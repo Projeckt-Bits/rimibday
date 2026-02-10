@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Rimi 💖</title>
+  <meta name="description" content="A love letter birthday wish for someone truly special." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- ENVELOPE INTRO — Tap to open                  -->
+  <!-- ══════════════════════════════════════════════ -->
+  <div id="envelope-intro" class="envelope-intro">
+    <div class="envelope-intro__bg"></div>
+
+    <!-- Floating hearts in the background -->
+    <div class="envelope-intro__hearts">
+      <span class="float-heart" style="--i:0">💌</span>
+      <span class="float-heart" style="--i:1">💖</span>
+      <span class="float-heart" style="--i:2">✨</span>
+      <span class="float-heart" style="--i:3">💕</span>
+      <span class="float-heart" style="--i:4">🌸</span>
+      <span class="float-heart" style="--i:5">💖</span>
+      <span class="float-heart" style="--i:6">✨</span>
+    </div>
+
+    <div class="envelope-wrapper">
+      <!-- Envelope body -->
+      <div class="envelope" id="envelope">
+        <!-- Back panel (the colored body) -->
+        <div class="envelope__back"></div>
+
+        <!-- Letter that slides out -->
+        <div class="envelope__letter" id="envelope-letter">
+          <p class="envelope__letter-text">Dear Rimi,</p>
+          <p class="envelope__letter-sub">Today is all about <em>you</em>.</p>
+          <span class="envelope__letter-heart">💖</span>
+        </div>
+
+        <!-- Front bottom panel -->
+        <div class="envelope__front"></div>
+
+        <!-- Flap (triangle on top) -->
+        <div class="envelope__flap" id="envelope-flap"></div>
+      </div>
+
+      <!-- CTA below envelope -->
+      <p class="envelope-intro__cta" id="envelope-cta">Tap to open</p>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════ -->
+  <!-- MAIN CONTENT — Hidden until envelope opens     -->
+  <!-- ══════════════════════════════════════════════ -->
+  <main id="main-content" class="main-content">
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- SECTION 1 — HERO: Full-screen photo + text -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="hero" class="hero">
+      <div class="hero__overlay"></div>
+      <img src="hero.jpeg" alt="Birthday girl" class="hero__photo" />
+      <div class="hero__content">
+        <p class="hero__pretext">Dear Rimi,</p>
+        <h1 class="hero__heading">Today is all<br />about <span class="hero__highlight">you</span>.</h1>
+        <div class="hero__scroll-hint">
+          <span>Scroll down</span>
+          <div class="hero__arrow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!-- SECTION 2 — COLOR SCROLL: Smooth background shift  -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section id="color-scroll" class="color-scroll">
+      <div class="color-scroll__inner">
+        <div class="color-scroll__card reveal" data-delay="0">
+          <span class="color-scroll__emoji">✨</span>
+          <p>Every moment with you feels like magic…</p>
+        </div>
+        <div class="color-scroll__card reveal" data-delay="100">
+          <span class="color-scroll__emoji">🌸</span>
+          <p>You make the ordinary feel extraordinary.</p>
+        </div>
+        <div class="color-scroll__card reveal" data-delay="200">
+          <span class="color-scroll__emoji">🌅</span>
+          <p>Like sunsets that take your breath away…</p>
+        </div>
+        <div class="color-scroll__card reveal" data-delay="300">
+          <span class="color-scroll__emoji">💫</span>
+          <p>…that's what knowing you feels like.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- SECTION 3 — MESSAGE REVEAL: Punchy lines   -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="message" class="message">
+      <div class="message__line reveal" data-delay="0">
+        <span class="message__number">365</span>
+        <span class="message__text">days of you…</span>
+      </div>
+      <div class="message__line reveal" data-delay="150">
+        <span class="message__number">8,760</span>
+        <span class="message__text">hours of laughing at your jokes…</span>
+      </div>
+      <div class="message__line reveal" data-delay="300">
+        <span class="message__number">525,600</span>
+        <span class="message__text">minutes of being grateful for you…</span>
+      </div>
+      <div class="message__divider reveal" data-delay="200"></div>
+      <div class="message__final reveal" data-delay="400">
+        <p>And I'd do it all over again.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ -->
+    <!-- SECTION 4 — FOOTER         -->
+    <!-- ═══════════════════════════ -->
+    <footer id="footer" class="footer">
+      <div class="footer__hearts">
+        <span>💖</span><span>💖</span><span>💖</span>
+      </div>
+      <h2 class="footer__heading reveal">Happy Birthday,<br /><span class="footer__name">Rimi</span></h2>
+      <p class="footer__sub reveal" data-delay="200">You deserve all the love in the world.</p>
+      <a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer" class="footer__song-link reveal"
+        data-delay="400">
+        <span class="footer__play-icon">▶</span>
+        Play Her Favorite Song
+      </a>
+      <p class="footer__made">Made with ❤️ just for you</p>
+    </footer>
+
+  </main>
+
+  <!-- Floating particles canvas -->
+  <canvas id="particles"></canvas>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
