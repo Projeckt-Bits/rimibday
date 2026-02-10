@@ -710,6 +710,40 @@ body.no-scroll {
 }
 
 /* ═══════════════════════════════════════════════
+   MUSIC TOGGLE
+   ═══════════════════════════════════════════════ */
+.music-toggle {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 9998;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(236, 72, 153, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(236, 72, 153, 0.35);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.music-toggle:hover {
+  transform: scale(1.1);
+  background: rgba(236, 72, 153, 0.9);
+}
+
+.music-toggle__icon {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+/* ═══════════════════════════════════════════════
    PARTICLES CANVAS
    ═══════════════════════════════════════════════ */
 #particles {

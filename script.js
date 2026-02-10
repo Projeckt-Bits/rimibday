@@ -12,11 +12,37 @@
     const mainContent = document.getElementById('main-content');
     const envelopeWrapper = document.querySelector('.envelope-wrapper');
 
+    // ─── Background Music ──────────────────────────
+    const bgMusic = document.getElementById('bg-music');
+    const musicToggle = document.getElementById('music-toggle');
+    const musicIcon = document.getElementById('music-icon');
+    let isMuted = false;
+
+    function startMusic() {
+        if (!bgMusic) return;
+        bgMusic.volume = 0.5;
+        bgMusic.play().catch(() => {
+            // Autoplay blocked — will retry on next user gesture
+        });
+    }
+
+    if (musicToggle) {
+        musicToggle.addEventListener('click', () => {
+            if (!bgMusic) return;
+            isMuted = !isMuted;
+            bgMusic.muted = isMuted;
+            musicIcon.textContent = isMuted ? '🔇' : '🔊';
+        });
+    }
+
     let envelopeOpened = false;
 
     function openEnvelope() {
         if (envelopeOpened) return;
         envelopeOpened = true;
+
+        // Start music on user gesture (tap)
+        startMusic();
 
         // Step 1: Open the flap
         envelope.classList.add('opened');

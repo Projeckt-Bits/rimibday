@@ -134,15 +134,20 @@
       </div>
       <h2 class="footer__heading reveal">Happy Birthday,<br /><span class="footer__name">Rimi</span></h2>
       <p class="footer__sub reveal" data-delay="200">You deserve all the love in the world.</p>
-      <a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer" class="footer__song-link reveal"
-        data-delay="400">
-        <span class="footer__play-icon">▶</span>
-        Play Her Favorite Song
-      </a>
       <p class="footer__made">Made with ❤️ just for you</p>
     </footer>
 
   </main>
+
+  <!-- Background music -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="Happy_Birthday_songmp3.m4a" type="audio/mp4" />
+  </audio>
+
+  <!-- Music toggle button -->
+  <button id="music-toggle" class="music-toggle" aria-label="Toggle music">
+    <span class="music-toggle__icon" id="music-icon">🔊</span>
+  </button>
 
   <!-- Floating particles canvas -->
   <canvas id="particles"></canvas>
